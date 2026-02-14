@@ -6,3 +6,4 @@ public abstract class BaseEntity : IAuditableEntity
     public DateTime CreatedAt { get; set; }
     public DateTime UpdatedAt { get; set; }
 }
+// Base domain entity
