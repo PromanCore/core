@@ -10,3 +10,4 @@ public class DomainException : Exception
     {
     }
 }
+// Domain exceptions base
