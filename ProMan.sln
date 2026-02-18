@@ -7,6 +7,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{478624AB-FC3
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProMan.Domain", "src\ProMan.Domain\ProMan.Domain.csproj", "{C24AAF37-35CE-406F-88BB-27FC8A2B023D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProMan.Application", "src\ProMan.Application\ProMan.Application.csproj", "{CB320D8E-5905-48A8-9BD4-0C6408E7AA21}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -20,8 +22,13 @@ Global
 		{C24AAF37-35CE-406F-88BB-27FC8A2B023D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C24AAF37-35CE-406F-88BB-27FC8A2B023D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C24AAF37-35CE-406F-88BB-27FC8A2B023D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB320D8E-5905-48A8-9BD4-0C6408E7AA21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB320D8E-5905-48A8-9BD4-0C6408E7AA21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB320D8E-5905-48A8-9BD4-0C6408E7AA21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB320D8E-5905-48A8-9BD4-0C6408E7AA21}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{C24AAF37-35CE-406F-88BB-27FC8A2B023D} = {478624AB-FC38-4522-AB0F-BFC4863088DB}
+		{CB320D8E-5905-48A8-9BD4-0C6408E7AA21} = {478624AB-FC38-4522-AB0F-BFC4863088DB}
 	EndGlobalSection
 EndGlobal
