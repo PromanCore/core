@@ -66,3 +66,4 @@ public class ProjectsController : BaseApiController
         return OkResponse(result);
     }
 }
+// Projects controller endpoints
