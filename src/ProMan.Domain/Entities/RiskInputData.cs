@@ -20,3 +20,4 @@ public class RiskInputData : BaseEntity
 
     public Project Project { get; set; } = null!;
 }
+// Risk data analysis inputs
