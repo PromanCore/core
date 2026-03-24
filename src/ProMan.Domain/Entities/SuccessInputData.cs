@@ -19,3 +19,4 @@ public class SuccessInputData : BaseEntity
     public Project Project { get; set; } = null!;
     public ICollection<ExpectedKPI> ExpectedKPIs { get; set; } = new List<ExpectedKPI>();
 }
+// Success data prediction inputs
