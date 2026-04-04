@@ -8,3 +8,4 @@ public class AIApiResponse
     public string? FinishReason { get; set; }
     public string? DataSourcesUsed { get; set; }
 }
+// AI API responses
