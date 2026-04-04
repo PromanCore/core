@@ -15,3 +15,4 @@ public class AISettings
     public int CircuitBreakerWindowMinutes { get; set; } = 10;
     public int CircuitBreakerResetMinutes { get; set; } = 15;
 }
+// Analysis pipeline settings
