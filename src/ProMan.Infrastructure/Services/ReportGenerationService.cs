@@ -867,3 +867,4 @@ public class ReportGenerationService : IReportGenerationService
         return "Success Improvement";
     }
 }
+// Report assembly logic
