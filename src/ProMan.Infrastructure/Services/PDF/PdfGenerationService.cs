@@ -661,3 +661,4 @@ public class PdfGenerationService : IPdfGenerationService
         return false;
     }
 }
+// PDF Generation logic
