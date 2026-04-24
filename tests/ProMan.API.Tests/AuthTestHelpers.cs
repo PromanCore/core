@@ -88,3 +88,4 @@ public static class AuthTestHelpers
 }
 
 public record AuthSession(string AccessToken, string RefreshToken, Guid UserId, string Email);
+// Shared auth helpers
