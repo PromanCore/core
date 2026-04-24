@@ -16,3 +16,4 @@ public class HealthCheckTests
         response.StatusCode.Should().Be(HttpStatusCode.OK);
     }
 }
+// Health checks
