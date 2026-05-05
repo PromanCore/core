@@ -171,4 +171,3 @@ public class RiskOperationalFactorsInput
 
     public RiskExternalDependenciesInput? ExternalDependencies { get; set; }
 }
-// Risk models mapping

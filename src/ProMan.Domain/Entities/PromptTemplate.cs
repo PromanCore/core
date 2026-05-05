@@ -11,4 +11,3 @@ public class PromptTemplate : BaseEntity
     public int Version { get; set; }
     public bool IsActive { get; set; } = true;
 }
-// Prompt templating

@@ -6,4 +6,3 @@ public class ConfigurationException : Exception
     {
     }
 }
-// Configuration validation

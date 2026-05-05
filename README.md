@@ -55,6 +55,3 @@ dotnet user-secrets set "EmailSettings:PasswordResetBaseUrl" "http://localhost:5
 Swagger UI is available at `/swagger` when running in Development mode.
 
 Health check endpoint: `GET /health`
-
-<!-- TODO: Add architecture diagram -->
-<!-- TODO: Add setup instructions -->

@@ -105,4 +105,3 @@ public class AuthController : BaseApiController
         return OkResponse<object>(new { message = "Your account and all associated data have been permanently deleted" });
     }
 }
-// Auth controller endpoints

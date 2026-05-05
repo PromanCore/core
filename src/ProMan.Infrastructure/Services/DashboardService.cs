@@ -695,4 +695,3 @@ public class DashboardService : IDashboardService
         public bool RiskData { get; set; }
     }
 }
-// Dashboard aggregation
